@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color change</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        .heading{
+            background-color:#212121;
+            /* width:100% ; */
+            margin-bottom: 20px;
+            margin-top:20px;
+            padding:10px;
+            border-radius:20px;
+            
+        }
+        .heading > h1{
+            font-size:40px;
+            font-family:cursive;
+        }
+        * {
+            font-family: cursive;
+        }
+        .color{
+              margin-bottom: 20px;
+            margin-top:20px;
+           
+        }
+        .c1{
+            height:150px;
+            width:150px;
+            background-color:#fff;
+        }
+           .c2{
+            height:150px;
+            width:150px;
+            background-color:#FFCF00;
+        }
+           .c3{
+            height:150px;
+            width:150px;
+            background-color:#FF6A1C;
+        }
+           .c4{
+            height:150px;
+            width:150px;
+            background-color:#03AED2;
+        }
+        .button{
+            display: flex;
+            justify-content: center;
+            
+        }
+        .b1{
+            font-family:Arial, Helvetica, sans-serif;
+            font-size:20px;
+        }
+    
+    </style>
+</head>
+<body style="background-color: #2C2C2C; color:#fff">
+    <div class="container-fluid">
+        <div class="row justify-content-evenly" >
+            <div class="col-10 heading">
+                <h1 style="text-align: center;">Color Change </h1>
+            </div>
+        </div>
+      <div class="row justify-content-evenly">
+       <div class="col-5 col-md-2 color">
+        <h3>White</h3>
+        <div class="c1"></div>
+       </div>
+       <div class="col-5 col-md-2 color">
+        <h3>Yellow</h3>
+        <div class="c2"></div>
+       </div>
+       <div class="col-5 col-md-2 color">
+        <h3>Orange</h3>
+        <div class="c3">
+
+        </div>
+       </div>
+       <div class="col-5 col-md-2 color">
+        <h3>Blue</h3>
+        <div class="c4">
+
+        </div>
+       </div>
+      </div>
+    </div>
+    
+
+    <div class="container-fluid "  style="margin-top:20px;">
+        <div class="row justify-content-evenly">
+            <div class="col-10  button">
+                 <button type="button" class="btn btn-secondary b1"onclick="location.reload()" >Refresh Page</button>
+            </div>
+        </div>
+    </div>
+</body>
+<script>
+
+
+
+
+
+    let a= Math.floor(Math.random()*10 +1)
+  
+
+    function colorchange(val){
+        if(val===1){
+            document.querySelector(".c1").style.backgroundColor="#D9CFC7"
+            document.querySelector(".c2").style.backgroundColor="#FFF6A1"
+             document.querySelector(".c3").style.backgroundColor="#D46D25"
+              document.querySelector(".c4").style.backgroundColor="#CFEBFF"
+        }
+        else if( val===2){
+                document.querySelector(".c1").style.backgroundColor="#FBEFEF"
+            document.querySelector(".c2").style.backgroundColor="#FFDE4E"
+             document.querySelector(".c3").style.backgroundColor="#FF9D4D"
+              document.querySelector(".c4").style.backgroundColor="#1B4EF5"
+        }
+          else if( val===3){
+                document.querySelector(".c1").style.backgroundColor="#E5EEE4"
+            document.querySelector(".c2").style.backgroundColor="#FBC02D"
+             document.querySelector(".c3").style.backgroundColor="#FE7F2D"
+              document.querySelector(".c4").style.backgroundColor="#4BB8FA"
+        }
+        else if( val===4){
+              document.querySelector(".c1").style.backgroundColor="#F5F5F5"
+            document.querySelector(".c2").style.backgroundColor="#FFCF00"
+             document.querySelector(".c3").style.backgroundColor="#D46D25"
+              document.querySelector(".c4").style.backgroundColor="#293681"
+        }
+          else if( val===5){
+              document.querySelector(".c1").style.backgroundColor="#FFFDEB"
+            document.querySelector(".c2").style.backgroundColor="#D6FB61"
+             document.querySelector(".c3").style.backgroundColor="#FF8F00"
+              document.querySelector(".c4").style.backgroundColor="#4382DF"
+        }
+          else if( val===6){
+              document.querySelector(".c1").style.backgroundColor="#E4EFE7"
+            document.querySelector(".c2").style.backgroundColor="#E4D329"
+             document.querySelector(".c3").style.backgroundColor="#E89951"
+              document.querySelector(".c4").style.backgroundColor="#AEE2FF"
+        }
+          else if( val===7){
+              document.querySelector(".c1").style.backgroundColor="#FBF8EF"
+            document.querySelector(".c2").style.backgroundColor="#F7DD7D"
+             document.querySelector(".c3").style.backgroundColor="#F59E0B"
+              document.querySelector(".c4").style.backgroundColor="#2C5EAD"
+        }
+          else if( val===8){
+              document.querySelector(".c1").style.backgroundColor="#F7F7F7"
+            document.querySelector(".c2").style.backgroundColor="#F8DE22"
+             document.querySelector(".c3").style.backgroundColor="#D97A2B"
+              document.querySelector(".c4").style.backgroundColor="#0D0B61"
+        }
+          else if( val===9){
+              document.querySelector(".c1").style.backgroundColor="#FFFDEC"
+            document.querySelector(".c2").style.backgroundColor="#FFDE42"
+             document.querySelector(".c3").style.backgroundColor="#FFAA00"
+              document.querySelector(".c4").style.backgroundColor="#2FA4D7"
+        }
+          else if( val===10){
+              document.querySelector(".c1").style.backgroundColor="#FDF7F4"
+            document.querySelector(".c2").style.backgroundColor="#FFD45A"
+             document.querySelector(".c3").style.backgroundColor="#F68048"
+              document.querySelector(".c4").style.backgroundColor="#5478FF"
+        }
+
+    }
+    colorchange(a)
+    
+</script>
+</html>
